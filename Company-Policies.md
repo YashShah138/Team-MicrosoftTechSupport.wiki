@@ -4,4 +4,4 @@
 * Issues are closed by the person who is assigned to it
 * Everyone adds their ideas to the Wiki
 * Pull before you push code
-* Pull every second of the day
+* Pull every whenever possible
