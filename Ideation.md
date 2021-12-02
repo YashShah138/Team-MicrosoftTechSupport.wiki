@@ -1,5 +1,5 @@
 We created a Brain Write to generate ideas from all of our group members
 
-![link](https://docs.google.com/document/d/1uO7-vhwIcsw03wG-ge-QsuRTt6Hb2teqVQLWG1vhF6Y/edit?usp=sharing)
+- [link](https://docs.google.com/document/d/1uO7-vhwIcsw03wG-ge-QsuRTt6Hb2teqVQLWG1vhF6Y/edit?usp=sharing)
 
 We decided on a website that displays the weather and reviews of specific beaches in San Diego
