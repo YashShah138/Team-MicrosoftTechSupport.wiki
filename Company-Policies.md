@@ -5,3 +5,5 @@
 * Everyone adds their ideas to the Wiki
 * Pull before you push code
 * Pull every whenever possible
+* Have code done by 10pm Sunday for delivery days
+* Server updated at 10pm Sundays and other times throughout the week stated at Deployment Plan
