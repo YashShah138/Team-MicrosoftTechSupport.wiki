@@ -1,13 +1,13 @@
 ### General
 
 * Update your own tickets with commits
-* Everyone has something in progress (have something in the in-progress section of the Scrumboard)
+* Everyone has something in progress (have something in the in-progress section of the Scrum-board)
 * Issues are closed by the person who is assigned to it
 * Everyone adds their ideas to the Wiki
 * Pull before you push code
 * Pull every whenever possible
 
-### Deployment Day
+### Delivery Day
 
 * Friday 8pm: Finish code
 * Friday 9pm: Github manager checks everything is in 
