@@ -11,6 +11,7 @@
 1. How busy it is
 1. Star review
 1. Q and A for the beaches
+
 Wacky things
 1. Posting pictures and videos
 1. Donation page
