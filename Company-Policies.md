@@ -9,8 +9,8 @@
 
 ### Delivery Day
 
-* Friday 8pm: Finish code
-* Friday 9pm: Github manager checks everything is in 
-* Saturday 9pm: Server updated at 10pm Sundays and other times throughout the week stated at Deployment Plan
-* Saturday 9pm: Deployment manager checks everything works
-* Saturday: Scrum Master updates Time box
+* Night Before 6pm: Finish code
+* Night Before 7pm: Github manager checks everything is in 
+* Night Before 8pm: Server updated at 10pm Sundays and other times throughout the week stated at Deployment Plan
+* Night Before 9pm: Deployment manager checks everything works
+* Night Before: Scrum Master updates Time box
