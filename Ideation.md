@@ -7,3 +7,9 @@ We decided on a website that displays the weather and reviews of specific beache
 
 ### Brainwrite 1
 ![](https://raw.githubusercontent.com/YashShah138/Team-MicrosoftTechSupport/main/Static/Wiki/Brain%20Write%201.png)
+
+### Brainwrite 2
+![](https://raw.githubusercontent.com/YashShah138/Team-MicrosoftTechSupport/main/Static/Wiki/Brain%20Write%202.png)
+
+### Wireframe
+![](https://raw.githubusercontent.com/YashShah138/Team-MicrosoftTechSupport/main/Static/Wiki/Wireframe.png)
