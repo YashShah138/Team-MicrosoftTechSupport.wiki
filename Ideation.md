@@ -4,3 +4,6 @@ We created a Brain Write to generate ideas from all of our group members
 - Our theme for the website will be light blue and dark blue. 
 
 We decided on a website that displays the weather and reviews of specific beaches in San Diego
+
+### Brainwrite 1
+![](https://raw.githubusercontent.com/YashShah138/Team-MicrosoftTechSupport/main/Static/Wiki/Brain%20Write%201.png)
