@@ -19,4 +19,9 @@ This is an API which shows data of NHL stats
 - Constantly pulls new data from the database
 # Request
 
+- Fetch requests data, and typically gets a response
+# Response
+- The response made from the request
+
+![Requests JSON data](https://user-images.githubusercontent.com/89176673/150580678-bc80639a-976d-4745-8297-2faee07cde82.PNG)
 
