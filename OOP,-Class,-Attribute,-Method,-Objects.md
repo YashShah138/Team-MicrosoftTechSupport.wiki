@@ -2,9 +2,10 @@
 
 ## Object-Oriented Programming
 
-Grady Booch defined OOP as “a method of implementation in which programs are organized as cooperative collections of objects, each of which represents an instance of some class, and whose classes are all members of a hierarchy of classes united via inheritance relationships”
-I would say OOP allows collections of related objects to perform business functions of value to customers. Those classes are best related to each other loosely, avoiding strong coupling such as inheritance. Ideally OOP class interactions are achieved through abstract interfaces. 
-OOP was considered an improvement (i.e. C++) over earlier functional programming approaches such as C. 
+* Grady Booch defined OOP as “a method of implementation in which programs are organized as cooperative collections of objects, each of which represents an instance of some class, and whose classes are all members of a hierarchy of classes united via inheritance relationships”
+* I would say OOP allows collections of related objects to perform business functions of value to customers. Those classes are best related to each other loosely, avoiding strong coupling such as inheritance. Ideally OOP class interactions are achieved through abstract interfaces. 
+* OOP was seen as an improvement over functional programming approaches because of aggregation, encapsulation, data hiding, re-use, and persisting data in memory (state).
+* Python language is built on C and works equally well for OOP or Functional programming
 
 ## Class
 
