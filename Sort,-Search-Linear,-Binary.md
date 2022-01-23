@@ -7,7 +7,7 @@ Unless the list of data items is short a linear search should not be used.
 
 Example of an ugly linear search:
 
-'''
+```
 def linear_Search(listOfStuff, n, key):  
   
     # Searching listOfStuff sequentially  
@@ -15,23 +15,24 @@ def linear_Search(listOfStuff, n, key):
         if (listOfStuff[i] == key):  
             return i  
     return -1  
-'''
+```
 
 
 ## Binary Searching
-The binary search works by repeatedly dividing up in half the portion of the list that might contain the search item, until we have just one place left to check (the thing we want to find).
-This is at the worst case Log n number of searches to find our item in a sorted list.
-A binary search only works if the data is sorted.
-For larger data sets, sort the data, then use binary search.
-In Python 3.10 we can use containers that automatically work as ordered so we can just use binary search.
-I learned recently that older versions of Python behaved differently and some structures were unordered. 
+
+* The binary search works by repeatedly dividing up in half the portion of the list that might contain the search item, until we have just one place left to check (the thing we want to find).
+* This is at the worst case Log n number of searches to find our item in a sorted list.
+* A binary search only works if the data is sorted.
+* For larger data sets, sort the data, then use binary search.
+* In Python 3.10 we can use containers that automatically work as ordered so we can just use binary search.
+* I learned that before Python 3.7 Dictionaries were unordered and now they are automatically ordered; good to know!
 
 
 ***
 
 Example of a binary search using recursion (shorter code) in Python
 
-'''
+```
  def binarySearch(array, x, low, high):
 
     if high >= low:
