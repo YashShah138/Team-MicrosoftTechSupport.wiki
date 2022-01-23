@@ -35,6 +35,7 @@ Import Py
 * For libraries, separate out whatever the two depend on into a new library so it's no longer circular
 * Consider the chicken and egg problem as an analogy.
 * A chicken is needed to lay eggs, and eggs need chickens to hatch them. 
-* Chicken and Egg have a circular dependency on each other
+* Chicken and Egg have a circular dependency on each other that we cannot fix with abstract interfaces
+* given our current knowledge of Chickens and Eggs, it is an unsolvable dependency
  
-![Chicken Egg Dependency Loop](https://images.app.goo.gl/p6N1KBnSh9Uoyqdm9)
+![Chicken Egg Dependency Loop](https://drek4537l1klr.cloudfront.net/seemann2/Figures/06-12.png)
