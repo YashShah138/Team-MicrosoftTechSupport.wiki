@@ -52,4 +52,11 @@ A singleton is a special class that has only one object which gets shared.
 
 
 ## Here is an example of a function being defined and injected into an object using OOP 
+```
+document.getElementById("sun-button").onclick = function (){
+            var forSectionContent = "";
+            for(var i = 0; i <= 35; i++){
+                forSectionContent += '<img class="forimage" src="https://res.cloudinary.com/grohealth/image/upload/f_auto,fl_lossy,q_auto/v1583920665/DCUK/Content/iStock-947314334-1000x600.jpg">';
+            }
+```
 ![OOP](https://user-images.githubusercontent.com/89176673/150482982-7ecf6054-2bf7-46d8-a58b-20ed2d4964c9.PNG)
