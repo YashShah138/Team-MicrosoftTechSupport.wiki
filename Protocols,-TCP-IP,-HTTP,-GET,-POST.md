@@ -8,9 +8,8 @@
 > Transfer files: File Transfer Protocol (FTP)
 > Support electronic mail transport: Simple Mail Transfer Protocol (SMTP)
 
-* A few cool protocols you may not know about
+* A new protocol you may have heard of:
 > Buy and trade crypto-currency: Bitcoin, yes it's a protocol! 
-> Download and watch a hard to find, old movie: BitTorrent uses an open-source uTorrent protocol
 
 ## TCP IP
 
@@ -19,7 +18,7 @@
 * Used when applications need to communicate reliably and speed is a secondary concern
 * TCP is the ideal protocol for transferring information like still images, data files, and web pages that need a guaranteed and reliable delivery
 * TCP is slower than a protocol like UDP
-* BitTorrent applications (uTorrent protocol) make use of TCP/IP as the transport protocol
+* BitTorrent applications are TCP/IP and built on open-source uTorrent protocol 
 
 ## UDP
 
