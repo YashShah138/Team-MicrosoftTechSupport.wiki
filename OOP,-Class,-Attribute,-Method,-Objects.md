@@ -49,3 +49,7 @@ In order to use a class, we need to initialize it in the form of objects.
 In some languages a class can be an abstract class that is not initialized, but used as a base class from which other classes can inherit. For example, an abstract Car class from which an SUV class inherits behavior.
 A singleton is a special class that has only one object which gets shared. 
 * An analogy would be me, Valen, am an instance of Human being but am a singular object instance.
+
+
+## Here is an example of a function being defined and injected into an object using OOP 
+![OOP](https://user-images.githubusercontent.com/89176673/150482982-7ecf6054-2bf7-46d8-a58b-20ed2d4964c9.PNG)
