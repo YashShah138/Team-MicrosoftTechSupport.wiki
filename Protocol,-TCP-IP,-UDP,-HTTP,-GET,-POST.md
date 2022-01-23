@@ -49,3 +49,8 @@
 * An HTTP POST method requests a server to create a resource. 
 * POST is non-idempotent which means multiple requests can and likely will have different effects.
 * If you want to change data you can use any one of the HTTP POST, PUT, PATCH or DELETE methods.
+
+This example performs an HTTP POST to login to a website with username and password
+```
+curl -X POST http://www.mywebsite.com/login/ -d 'username=myusername&password=mypassword'
+```
