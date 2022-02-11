@@ -7,6 +7,7 @@ Add content here...
 
 <img width="672" alt="Screen Shot 2022-02-11 at 11 38 40 AM" src="https://user-images.githubusercontent.com/89223735/153658252-582dfacd-e0d4-4078-8d97-f60fcf2cbc27.png"> / 
 <img width="906" alt="Screen Shot 2022-02-11 at 11 38 58 AM" src="https://user-images.githubusercontent.com/89223735/153658284-7f7b3db7-f99f-4685-9e12-84bde39c531e.png"> / 
+<img width="803" alt="Screen Shot 2022-02-11 at 11 41 57 AM" src="https://user-images.githubusercontent.com/89223735/153658691-034f5789-cc71-4d6f-8304-c131800628bf.png"> / 
 <img width="1152" alt="Screen Shot 2022-02-11 at 11 40 00 AM" src="https://user-images.githubusercontent.com/89223735/153658420-a484a503-7275-4b42-82b8-7286e3e73b3d.png"> / 
  I got 2/3 because I missread the answer. I thought it meant that it it breaks up the pieces in small bits. But it meant exponentially decreasing.
 
