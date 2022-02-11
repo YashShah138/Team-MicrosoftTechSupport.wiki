@@ -13,8 +13,14 @@ Add content here...
 
 ***
 
-# Jay - (name of pbl feature here)
+# Jay - (API Search Feature)
 Add content here...
+3ai. My feature is an API which has a search feature which is intended to receive the JSON data of a Surfing API and get the stats  when you type in a keyword in the search bar.
+
+aii. The functionality will take the user input and find a keyword using the input text button on HTML. The JSON data automatically iterates the code, which will be called upon through an if else function. In the if else function I will make it so that if there is not an value in the API which the user searches up, an error message will pop up. 
+
+aiii. The input will be taken from a 
+
 
 ***
 
