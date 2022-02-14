@@ -27,18 +27,34 @@ aiii. The input will be taken from a
 
 ***
 
-# Akhil - Site Search Feature
-### Purpose
-3A 
-* i.) Search feature navigating page is main purpose.... elaborate more after code is done
-* ii.) Functionality shown is the search feature which takes inputs from the user and error message and prompt if the input is invalid
-*  iii.) Input is taken from the user, which are names of beach pages on the website. The output is a rendered page displayed of the user's desired inputted beach. If the input is invalid, or the page does not exist, the output is an error message prompting the user to enter a different name to search for a page that exists. Parameters can be changed to use different dictionaries (ex: beach pages, about pages, pbl pages etc.)
+# Akhil - Site Search Feature - [Video Link](#)
+### 3A 
+**Overall purpose:** Navigate our Beach Resource Website easier by searching for pages.
+**Functionality/Input:** Input text and submit into a search bar which returns a rendered html page based on what was searched for. Inputted invalid request for a page that does not exist, and an error message is displayed with a prompt that includes and example of what to search for.
+**Input/Output:** Text is inputted, rendered html page or error message is outputted.
 
-Temp Code Snippets:
-## JS
-<img width="1070" alt="Screen Shot 2022-02-11 at 11 31 02 AM" src="https://user-images.githubusercontent.com/89219514/153657243-fc0159c8-a7d3-4b16-913d-3f2673b3e1d5.png">
-<img width="1066" alt="Screen Shot 2022-02-11 at 11 31 32 AM" src="https://user-images.githubusercontent.com/89219514/153657296-837a2122-8c81-4dfe-9479-cd1fad3416b7.png">
+### 3B
+Storing Data in a List:
 
-## HTML
-<img width="795" alt="Screen Shot 2022-02-11 at 11 32 05 AM" src="https://user-images.githubusercontent.com/89219514/153657365-8fea2b43-ab10-4420-9ee6-9a8889c36cbf.png">
+<img width="584" alt="Screen Shot 2022-02-14 at 11 07 01 AM" src="https://user-images.githubusercontent.com/89219514/153929719-5b4d9f67-8d41-403a-8c74-a664aaa18083.png">
+
+Using the Data:
+
+<img width="1011" alt="Screen Shot 2022-02-14 at 11 08 21 AM" src="https://user-images.githubusercontent.com/89219514/153929873-dbe1e322-4932-439a-a93c-4df032a9a401.png">
+
+The list being used in this example is beachPages. The other lists can be used by changing the function's used parameter value. The data in the list is organized as a dictionary, and each item in the list represents the name of one of the beach pages and its corresponding url. The list is used to manage complexity by organizing all of the pages into a list which can be iterated through. This makes searching for the desired list easy by iterating through each item and checking whether it matches the user's input. Without using a list like this, searching all of the pages and their url's would not be possible. 
+
+### 3C
+Procedure:
+
+<img width="1006" alt="Screen Shot 2022-02-14 at 11 16 09 AM" src="https://user-images.githubusercontent.com/89219514/153930922-2a556827-2c0a-4f89-8ef5-7f26c0caaa15.png">
+
+Calling the procedure:
+
+<img width="837" alt="Screen Shot 2022-02-14 at 11 17 17 AM" src="https://user-images.githubusercontent.com/89219514/153931049-79f06f38-2d21-4406-ae52-1d51f728f3e2.png">
+
+The general function of the procedure recognizes the user's input into a text box, searches the dictionary for a matching beach page, and returns the link of the page. 
+
+**Detailed Description:** variable "x" contains the dictionary data as JSON information. Variable "input" gets user's input from the html search bar with the id "beachsearch". The input is turned to lowercase to prevent case sensitivity. A for loop sets an index marker at position 0, and loops the following instructions _n_ number of times where _n_ is the length of the list "beachPages": The algorithm checks if the substring of the input from index 0 to the length of the input matches any item in the dictionary using the same substring method. This allows a valid return even if the user does not enter the entire name of the page. If true, variable "link" gets assigned the corresponding url page and is returned. If none of the items in the list match the input, and error message is displayed, and gives and example using a random number function to pick a random index in the valid list to display as an example.
+
 
