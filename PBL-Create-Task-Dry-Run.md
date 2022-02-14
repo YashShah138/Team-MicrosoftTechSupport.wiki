@@ -2,6 +2,7 @@
 Add content here...
 
 ***
+***
 
 # Yash - (Beach Map)
 
@@ -15,6 +16,7 @@ Add content here...
 Add content here...
 
 ***
+***
 
 # Jay - (API Search Feature)
 Add content here...
@@ -24,7 +26,7 @@ aii. The functionality will take the user input and find a keyword using the inp
 
 aiii. The input will be taken from a 
 
-
+***
 ***
 
 # Akhil - Site Search Feature - [Video Link](#)
@@ -57,4 +59,7 @@ The general function of the procedure recognizes the user's input into a text bo
 
 **Detailed Description:** variable "x" contains the dictionary data as JSON information. Variable "input" gets user's input from the html search bar with the id "beachsearch". The input is turned to lowercase to prevent case sensitivity. A for loop sets an index marker at position 0, and loops the following instructions _n_ number of times where _n_ is the length of the list "beachPages": The algorithm checks if the substring of the input from index 0 to the length of the input matches any item in the dictionary using the same substring method. This allows a valid return even if the user does not enter the entire name of the page. If true, variable "link" gets assigned the corresponding url page and is returned. If none of the items in the list match the input, and error message is displayed, and gives and example using a random number function to pick a random index in the valid list to display as an example.
 
+### 3D
+**Call 1:** Search bar takes input of "Del Mar Beach", while function takes parameter "beachPages", and submit button is pressed. Condition tested by the first call is if the input matches an item in the "beachPages" list. Result of this call would return a rendered page with the url "/del-mar-beach/", and display the page. 
 
+**Call 2:** Search bar takes input of "Pacific Beach", while function takes parameter "aboutPages", and submit button is pressed. Condition tested by second call is if the input matches an item in the "aboutPages" list. Result of the call would not find a matching page in the list, and run the error code block, by returning the same page, and displaying an error message saying, "Page Does Not Exist. Please search for pages similar to: " and provides a random example of a page in "aboutPages".
