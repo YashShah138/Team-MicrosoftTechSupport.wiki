@@ -20,13 +20,19 @@ Add content here...
 
 # Jay - (API Search Feature)
 Add content here...
-3ai. My feature is an API which has a search feature which is intended to receive the JSON data of a Surfing API and get the stats  when you type in a keyword in the search bar.
+3ai. My feature is a ocean themed memory game designated to entertain the user. Essentially the game works like so: Shuffle the cards and lay them out face down in a grid. Pick a player to go first, then play proceeds clockwise. On your turn, flip over 2 cards on the table so everyone can see. If the cards are a matching pair, then you collect the cards face up in front of you and you flip over two more cards until you flip over two that do not match. Flip these cards back face down so they remain in the same spot and the next player goes. Continue until all the card pairs have been claimed.
 
-aii. The functionality will take the user input and find a keyword using the input text button on HTML. The JSON data automatically iterates the code, which will be called upon through an if else function. In the if else function I will make it so that if there is not an value in the API which the user searches up, an error message will pop up. 
+aii. 
+Here is a list used to reveal the cards and find a match. When the user gets a match the cards will reveal and be removed. If not they will flip down.
+![ssjsj](https://user-images.githubusercontent.com/89176673/155588934-21af6dcd-0d14-4e93-b98a-0a64c4042479.PNG)
 
-aiii. The input will be taken from a 
+aiii. 
+Here is my procedure. The procedure essentially shuffles the deck by setting the const equal to the deck length, which is 52 cards. The random index essentially generates a random number, and when you set this equal to the position, the position of the card will be random. Thus it will shuffle the cards. The function uses substitution of the variables to switch the cards. 
+![shuffledeck](https://user-images.githubusercontent.com/89176673/155589208-9170ca6e-1a50-41a2-accc-02cf6971bce9.PNG)
 
 ***
+
+
 ***
 
 # Akhil - Site Search Feature - [Video Link](#)
