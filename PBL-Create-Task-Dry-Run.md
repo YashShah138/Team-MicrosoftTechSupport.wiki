@@ -18,7 +18,7 @@ Add content here...
 ***
 ***
 
-# Jay - (API Search Feature)
+# Jay - (Memory Game)
 Add content here...
 3ai. My feature is a ocean themed memory game designated to entertain the user. Essentially the game works like so: Shuffle the cards and lay them out face down in a grid. Pick a player to go first, then play proceeds clockwise. On your turn, flip over 2 cards on the table so everyone can see. If the cards are a matching pair, then you collect the cards face up in front of you and you flip over two more cards until you flip over two that do not match. Flip these cards back face down so they remain in the same spot and the next player goes. Continue until all the card pairs have been claimed.
 
