@@ -30,6 +30,8 @@ aiii.
 Here is my procedure. The procedure essentially shuffles the deck by setting the const equal to the deck length, which is 52 cards. The random index essentially generates a random number, and when you set this equal to the position, the position of the card will be random. Thus it will shuffle the cards. The function uses substitution of the variables to switch the cards. 
 ![shuffledeck](https://user-images.githubusercontent.com/89176673/155589208-9170ca6e-1a50-41a2-accc-02cf6971bce9.PNG)
 
+For my array, I am planning on making an array of images regarding ocean themed images for the memory game. I have yet to make it yet though.
+
 ***
 
 
