@@ -37,4 +37,30 @@
 
 ***
 
-## CRUD Async Operation
+## CRUD Async Operation (Demonstrated in [Runtime Video](https://github.com/YashShah138/Team-MicrosoftTechSupport/wiki/PBL-FINAL-OVERVIEW/_edit#pbl-review-video-link-not-linked-yet-still-need-to-make-video))
+* Uses the Javascript FETCH API to ask (request) an output (response) when calling the database to display data
+* Fetch occurs asynchronously which doesn't require a page reload to update
+* can happen in the background while other processes are running
+* Fetch code will run when some "promise", usually when obtaining some returned piece of data, is satisfied
+### Async Code Commit:
+* [added new async py files](https://github.com/YashShah138/Team-MicrosoftTechSupport/commit/77642717993a5ac8cb599736efd9c5d4f9a4ebdd)
+* [changed main.py and model py files for async](https://github.com/YashShah138/Team-MicrosoftTechSupport/commit/fc788ec5546560ad380e9354f3e185351f3e3575)
+* [added navbar async link and updated db](https://github.com/YashShah138/Team-MicrosoftTechSupport/commit/3ce56987b4a45416d3830c4cc515b5c0bcb70932)
+* [fixed create feature for async](https://github.com/YashShah138/Team-MicrosoftTechSupport/commit/1f3cdeeed464387481fc704a12120593281e733b)
+
+***
+
+## PBL Features + Commits and Algorithms
+### Features and Commits:
+* [Custom Website Search Bar](https://github.com/YashShah138/Team-MicrosoftTechSupport/issues/55)
+* [Interactive Homepage Map](https://github.com/YashShah138/Team-MicrosoftTechSupport/commit/2bb4be567045b392dbd776ad220bd2717bc31d70#diff-8f553c7c3268349d99165e9e345506899460498c1b48f1205368cabd068f800e)
+* [Beach Information Pages (Del Mar Beach Example)](https://github.com/YashShah138/Team-MicrosoftTechSupport/blob/main/templates/assignments/Beaches/DelMarBeach.html)
+> * [Tidal API Integrated in Each Beach Page](https://github.com/YashShah138/Team-MicrosoftTechSupport/commit/56951014e7a50b32ec7e6b1caf3256eb110d4f44)
+> * [API Error Message for Debugging](https://github.com/YashShah138/Team-MicrosoftTechSupport/commit/03d2dd1c5afb61b9990af5d0152baa546530c407)
+* [Beach Word Scramble Game](https://github.com/YashShah138/Team-MicrosoftTechSupport/commit/05e8716818d0378055c603afb6f1b66d0e156c1a)
+* [Beach Finder Survey](https://github.com/YashShah138/Team-MicrosoftTechSupport/commits/main/templates/assignments/Survey.html)
+> * [Initial Commit](https://github.com/YashShah138/Team-MicrosoftTechSupport/commit/07bfdb5d08e160b82f20f6fae1ea680ba7033e89)
+> * [Survey Backend](https://github.com/YashShah138/Team-MicrosoftTechSupport/commit/bea38c02b4e7f1cc577109447ac2a386f717bfc6)
+> * [Added Points System](https://github.com/YashShah138/Team-MicrosoftTechSupport/commit/6f620a3556c9c2431cda7b6748fbda6e70057e4f)
+> * [Bug Fixes](https://github.com/YashShah138/Team-MicrosoftTechSupport/commit/33353f502326be65b961be12fb828d8ad012cfce)
+* 
