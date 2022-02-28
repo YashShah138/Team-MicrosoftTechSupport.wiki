@@ -5,9 +5,12 @@ Add content here... [https://youtu.be/k9uUI4-word scramble](https://youtu.be/k9u
  
 1.0 Overview of Word Scrambler
 Word Scrambler is a game that presents a list of scrambled words that the player must guess. The game tracks correct and incorrect guesses, with the game ending once all words have been determined correctly. Based on how well the player performed, they receive a star rating between zero to five stars. While the game is designed to be initialized with any number of words, the star rating is fixed at zero to five. 
+<img width="566" alt="Screen Shot 2022-02-28 at 10 12 56 AM" src="https://user-images.githubusercontent.com/89166851/156035835-60b9756e-987f-45bf-99b4-02b87b7008d1.png">
 1.1 Setup
 An array is initialized with the unscrambled words to be used during the game. 
 Global variables for keeping score are initialized (totalscore, etc.)
+<img width="282" alt="Screen Shot 2022-02-28 at 10 14 57 AM" src="https://user-images.githubusercontent.com/89166851/156036073-2e2c4ce6-5778-4005-ac4c-4390b7e0280a.png">
+<img width="432" alt="Screen Shot 2022-02-28 at 10 15 19 AM" src="https://user-images.githubusercontent.com/89166851/156036117-580db9be-464b-4ecb-b248-43b2468e71f6.png">
 1.1 Game Initialization
 The website is initialized by calling foo() which scrambles all the words in the word list creating a new array of scrambled words. The scrambled word list is turned into a string, which gets displayed to the player.
 1.1.0 Restart Game
@@ -16,18 +19,26 @@ The game can be restarted and re-initialized by refreshing the web browser.
 The player enters a guess into the text box and either hits the Enter key or clicks on the Submit button. This triggers the javascript that processes the guess.
 1.3 Process Guesses
 We iterate over the unscrambled word list and compare it to the guess provided by the player. 
+<img width="939" alt="Screen Shot 2022-02-28 at 10 17 42 AM" src="https://user-images.githubusercontent.com/89166851/156036437-c3d68358-7af4-4769-bb82-5f063500ac4a.png">
+
 1.3.1 Guessed Correctly
 If there is a match, then totalscore is updated and the correctly guessed word is removed from the list of available words. The scrambled version of the word guessed correctly is also removed from the list. 
+<img width="691" alt="Screen Shot 2022-02-28 at 10 19 17 AM" src="https://user-images.githubusercontent.com/89166851/156036647-4bc1e523-407e-4792-bed9-f5c1e5a240ef.png">
 1.3.2 Guessed Incorrectly
 The number of incorrect guesses is updated and the player is asked to try again. 
+<img width="719" alt="Screen Shot 2022-02-28 at 10 20 44 AM" src="https://user-images.githubusercontent.com/89166851/156036882-c89adaeb-98eb-42fd-b8b3-b0e27831e0f0.png">
 1.4 Game Over
 When all the words have been guessed correctly the player is informed that the game is over
+<img width="790" alt="Screen Shot 2022-02-28 at 10 21 16 AM" src="https://user-images.githubusercontent.com/89166851/156036946-0d159508-1ddf-4527-b4fd-81ddc0fb6fd7.png">
 1.4.1 Final Score Rating
 Based on how well the player did, they receive a zero to five gold star rating. 
 The algorithm awards each star by changing the graphic from a grey star to a gold star.
-All the stars are displayed at the end at once after the gold stars have been assigned. 
+All the stars are displayed at the end at 
+<img width="677" alt="Screen Shot 2022-02-28 at 10 22 45 AM" src="https://user-images.githubusercontent.com/89166851/156037157-74dbaaff-ea10-45b9-8739-3201dbb77baf.png">
+once after the gold stars have been assigned. 
+
 1.5 Future Work 
-There are additional improvements that can be made to the game.
+There are additional improvements that can be made to the game. In the future, I would make it where one word pops up at a time.
 1.5.1 Quitting
 Allow the player to quit if they cannot guess the words. The player would get a final star rating based on how well they did up to the point they quit. 
 1.5.2 Long Word Lists
@@ -116,6 +127,7 @@ Our stars are initially all grey. They are hidden by the javascript that initial
         </div>
 ***
 ***
+
 
 # Yash - (Tic Tac Toe) [Video](https://youtu.be/CTiaXashFsg)
 [Written Responses](https://docs.google.com/document/d/1UIRmeW4Dpcra5GtODsZPwa_F4fTg7O7HcxUMnaSb_u4/edit?usp=sharing) \
