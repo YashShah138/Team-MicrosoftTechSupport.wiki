@@ -15,9 +15,9 @@ The game can be restarted and re-initialized by refreshing the web browser.
 1.2 Game Play
 The player enters a guess into the text box and either hits the Enter key or clicks on the Submit button. This triggers the javascript that processes the guess.
 1.3 Process Guesses
-We iterate over the unscrambled word list and compare to the guess provided by the player. 
+We iterate over the unscrambled word list and compare it to the guess provided by the player. 
 1.3.1 Guessed Correctly
-If there is match, then totalscore is updated and the correctly guessed word is removed from the list of available words. The scrambled version of the word guessed correctly is also removed from the list. 
+If there is a match, then totalscore is updated and the correctly guessed word is removed from the list of available words. The scrambled version of the word guessed correctly is also removed from the list. 
 1.3.2 Guessed Incorrectly
 The number of incorrect guesses is updated and the player is asked to try again. 
 1.4 Game Over
@@ -31,7 +31,7 @@ There are additional improvements that can be made to the game.
 1.5.1 Quitting
 Allow the player to quit if they cannot guess the words. The player would get a final star rating based on how well they did up to the point they quit. 
 1.5.2 Long Word Lists
-The game is designed to support as many words as we add to the initial array. The display however does not format very long strings. If the game is going to handle a lot of words then the user interface for presenting those words should be improved from the current comma-separated list on a single line. 
+The game is designed to support as many words as we add to the initial array. The display however does not format very long strings. If the game is going to handle a lot of words then the user interfaces for presenting those words should be improved from the current comma-separated list on a single line. 
 
 2.0 HTML / CSS
 2.1.0 Background
@@ -92,7 +92,7 @@ This important line defines the body and also calls the javascript to initialize
 <body onload="initialize();">
 
 2.2.2 Guessbox
-The guessbox includes a scrambleword  label which is used to display all the scrambled words. It has a button that calles getguess() when pressed. It has a text box guesstext where the player enters in each word guess. The label score  is where the score is updated as the game is played.
+The guessing box includes a scramble word label which is used to display all the scrambled words. It has a button that calls get guess() when pressed. It has a text box guess text where the player enters in each word guess. The label score is where the score is updated as the game is played.
 
  <div class="guessbox" align="center">
             <label id="solve" font-size="20"><br><h2>Solve the scrambled words!</h2></label>
@@ -117,13 +117,12 @@ Our stars are initially all grey. They are hidden by the javascript that initial
 ***
 ***
 
-# Yash - (Beach Map)
-
-<img width="672" alt="Screen Shot 2022-02-11 at 11 38 40 AM" src="https://user-images.githubusercontent.com/89223735/153658252-582dfacd-e0d4-4078-8d97-f60fcf2cbc27.png"> / 
-<img width="906" alt="Screen Shot 2022-02-11 at 11 38 58 AM" src="https://user-images.githubusercontent.com/89223735/153658284-7f7b3db7-f99f-4685-9e12-84bde39c531e.png"> / 
-<img width="803" alt="Screen Shot 2022-02-11 at 11 41 57 AM" src="https://user-images.githubusercontent.com/89223735/153658691-034f5789-cc71-4d6f-8304-c131800628bf.png"> / 
-<img width="1152" alt="Screen Shot 2022-02-11 at 11 40 00 AM" src="https://user-images.githubusercontent.com/89223735/153658420-a484a503-7275-4b42-82b8-7286e3e73b3d.png"> / 
- I got 2/3 because I missread the answer. I thought it meant that it it breaks up the pieces in small bits. But it meant exponentially decreasing.
+# Yash - (Tic Tac Toe)
+![Video](https://youtu.be/H6AT-ZYe0d8) \
+<img width="407" alt="Screen Shot 2022-02-28 at 8 46 57 AM" src="https://user-images.githubusercontent.com/89223735/156023345-e65fab9b-a53e-4fab-8a55-f71059a18c0f.png"> \
+<img width="556" alt="Screen Shot 2022-02-28 at 8 47 11 AM" src="https://user-images.githubusercontent.com/89223735/156023379-5a570eb0-6c70-46c1-8117-d6d50b8aef07.png"> \
+<img width="1152" alt="Screen Shot 2022-02-11 at 11 40 00 AM" src="https://user-images.githubusercontent.com/89223735/153658420-a484a503-7275-4b42-82b8-7286e3e73b3d.png"> \ 
+ I got 2/3 because I missread the answer. I thought it meant that it breaks up the pieces in small bits. But it meant exponentially decreasing.
 
 # Avinh - Wordle Game
 Add content here...
@@ -133,9 +132,9 @@ Add content here...
 
 # Jay - (Memory Game) [Video Link](https://youtu.be/IBTZKOMER5w)
 ### 3A 
-**Overall purpose:** The overall purpose of the program is to provide for a fun, beach themed game, in which users can participate in. The game is a classic matching game, through which the agents can enjoy themselves to a witty game. 
+**Overall purpose:** The overall purpose of the program is to provide for a fun, beach-themed game, in which users can participate. The game is a classic matching game, through which the agents can enjoy themselves to a witty game. 
 **Functionality/Input:** The functionality of the program is to essentially flip two cards over permanently depending if they are a match or not. If the cards are not a match, then they will flip over. However if the agent picks two matching cards, they will recieve an alert which tells that them that got a match. The overall object of the game is to have all matching cards.
-**Input/Output:** Essentially the input is the moves which the agent chooses the cards in the game. The output would be the feedback receieved from the backend that lets the agent know if it was a match or not. If it was a match then the agent would be alerted with a message. 
+**Input/Output:** Essentially the input is the moves which the agent chooses the cards in the game. The output would be the feedback received from the backend that lets the agent know if it was a match or not. If it was a match then the agent would be alerted with a message. 
 
 ### 3B
 Storing Data in a List:
@@ -147,7 +146,7 @@ Using the Data:
 ![usinglist](https://user-images.githubusercontent.com/89176673/155948178-6960c95b-98cf-4441-8433-6bbcaec0cf31.PNG)
 
 
-The list being used in this example is frontimages. The list manages complexity so that I do not have to keep restating the same content. Instead, the list is called once so that it is not repetitive, and more efficient. The list just refers to the ids that I have given to my images (1-11). 
+The list being used in this example is front images. The list manages complexity so that I do not have to keep restating the same content. Instead, the list is called once so that it is not repetitive, and more efficient. The list just refers to the ids that I have given to my images (1-11). 
 
 ### 3C
 Procedure:
@@ -175,8 +174,8 @@ The same condition is being tested by the second call, as to whether the cards a
 # Akhil - Site Search Feature - [Video Link](https://youtu.be/98KXo33uTuY)
 ### 3A 
 **Overall purpose:** Navigate our Beach Resource Website easier by searching for pages.
-**Functionality/Input:** Input text and submit into a search bar which returns a rendered html page based on what was searched for. Inputted invalid request for a page that does not exist, and an error message is displayed with a prompt that includes and example of what to search for.
-**Input/Output:** Text is inputted, rendered html page or error message is outputted.
+**Functionality/Input:** Input text and submit into a search bar which returns a rendered HTML page based on what was searched for. Inputted invalid request for a page that does not exist, and an error message is displayed with a prompt that includes and example of what to search for.
+**Input/Output:** Text is inputted, rendered HTML page or error message is outputted.
 
 ### 3B
 Storing Data in a List:
@@ -187,7 +186,7 @@ Using the Data:
 
 <img width="1011" alt="Screen Shot 2022-02-14 at 11 08 21 AM" src="https://user-images.githubusercontent.com/89219514/153929873-dbe1e322-4932-439a-a93c-4df032a9a401.png">
 
-The list being used in this example is beachPages. The other lists can be used by changing the function's used parameter value. The data in the list is organized as a dictionary, and each item in the list represents the name of one of the beach pages and its corresponding url. The list is used to manage complexity by organizing all of the pages into a list which can be iterated through. This makes searching for the desired list easy by iterating through each item and checking whether it matches the user's input. Without using a list like this, searching all of the pages and their url's would not be possible. 
+The list being used in this example is beach pages. The other lists can be used by changing the function's used parameter value. The data in the list is organized as a dictionary, and each item in the list represents the name of one of the beach pages and its corresponding URL. The list is used to manage complexity by organizing all of the pages into a list which can be iterated through. This makes searching for the desired list easy by iterating through each item and checking whether it matches the user's input. Without using a list like this, searching all of the pages and their url's would not be possible. 
 
 ### 3C
 Procedure:
@@ -200,9 +199,9 @@ Calling the procedure:
 
 The general function of the procedure recognizes the user's input into a text box, searches the dictionary for a matching beach page, and returns the link of the page. 
 
-**Detailed Description:** variable "x" contains the dictionary data as JSON information. Variable "input" gets user's input from the html search bar with the id "beachsearch". The input is turned to lowercase to prevent case sensitivity. A for loop sets an index marker at position 0, and loops the following instructions _n_ number of times where _n_ is the length of the list "beachPages": The algorithm checks if the substring of the input from index 0 to the length of the input matches any item in the dictionary using the same substring method. This allows a valid return even if the user does not enter the entire name of the page. If true, variable "link" gets assigned the corresponding url page and is returned. If none of the items in the list match the input, and error message is displayed, and gives and example using a random number function to pick a random index in the valid list to display as an example.
+**Detailed Description:** variable "x" contains the dictionary data as JSON information. Variable "input" gets user's input from the HTML search bar with the id "beach search". The input is turned to lowercase to prevent case sensitivity. A for loop sets an index marker at position 0, and loops the following instructions _n_ number of times where _n_ is the length of the list "beachPages": The algorithm checks if the substring of the input from index 0 to the length of the input matches any item in the dictionary using the same substring method. This allows a valid return even if the user does not enter the entire name of the page. If true, variable "link" gets assigned to the corresponding URL page and is returned. If none of the items in the list match the input, and error message is displayed, and gives and example using a random number function to pick a random index in the valid list to display as an example.
 
 ### 3D
-**Call 1:** Search bar takes input of "Del Mar Beach", while function takes parameter "beachPages", and submit button is pressed. Condition tested by the first call is if the input matches an item in the "beachPages" list. Result of this call would return a rendered page with the url "/del-mar-beach/", and display the page. 
+**Call 1:** Search bar takes input of "Del Mar Beach", while function takes parameter "beachPages", and submit button is pressed. Condition tested by the first call is if the input matches an item in the "beach pages" list. Result of this call would return a rendered page with the URL "/del-mar-beach/", and display the page. 
 
-**Call 2:** Search bar takes input of "Pacific Beach", while function takes parameter "aboutPages", and submit button is pressed. Condition tested by second call is if the input matches an item in the "aboutPages" list. Result of the call would not find a matching page in the list, and run the error code block, by returning the same page, and displaying an error message saying, "Page Does Not Exist. Please search for pages similar to: " and provides a random example of a page in "aboutPages".
+**Call 2:** Search bar takes input of "Pacific Beach", while function takes parameter "aboutPages", and submit button is pressed. Condition tested by second call is if the input matches an item in the "about pages" list. Result of the call would not find a matching page in the list, and run the error code block, by returning the same page, and displaying an error message saying, "Page Does Not Exist. Please search for pages similar to: " and provides a random example of a page in "aboutPages".
