@@ -117,8 +117,8 @@ Our stars are initially all grey. They are hidden by the javascript that initial
 ***
 ***
 
-# Yash - (Tic Tac Toe)
-![Video](https://youtu.be/H6AT-ZYe0d8) \
+# Yash - (Tic Tac Toe) [Video](https://youtu.be/CTiaXashFsg)
+[Written Responses](https://docs.google.com/document/d/1UIRmeW4Dpcra5GtODsZPwa_F4fTg7O7HcxUMnaSb_u4/edit?usp=sharing) \
 <img width="407" alt="Screen Shot 2022-02-28 at 8 46 57 AM" src="https://user-images.githubusercontent.com/89223735/156023345-e65fab9b-a53e-4fab-8a55-f71059a18c0f.png"> \
 <img width="556" alt="Screen Shot 2022-02-28 at 8 47 11 AM" src="https://user-images.githubusercontent.com/89223735/156023379-5a570eb0-6c70-46c1-8117-d6d50b8aef07.png"> \
 <img width="1152" alt="Screen Shot 2022-02-11 at 11 40 00 AM" src="https://user-images.githubusercontent.com/89223735/153658420-a484a503-7275-4b42-82b8-7286e3e73b3d.png"> \ 
@@ -132,9 +132,9 @@ Add content here...
 
 # Jay - (Memory Game) [Video Link](https://youtu.be/IBTZKOMER5w)
 ### 3A 
-**Overall purpose:** The overall purpose of the program is to provide for a fun, beach-themed game, in which users can participate. The game is a classic matching game, through which the agents can enjoy themselves to a witty game. 
-**Functionality/Input:** The functionality of the program is to essentially flip two cards over permanently depending if they are a match or not. If the cards are not a match, then they will flip over. However if the agent picks two matching cards, they will recieve an alert which tells that them that got a match. The overall object of the game is to have all matching cards.
-**Input/Output:** Essentially the input is the moves which the agent chooses the cards in the game. The output would be the feedback received from the backend that lets the agent know if it was a match or not. If it was a match then the agent would be alerted with a message. 
+**Overall purpose:** The overall purpose of the program is to provide a fun, beach-themed game, in which users can participate. The game is a classic matching game, through which the agents can enjoy themselves to a witty game. 
+**Functionality/Input:** The functionality of the program is to essentially flip two cards over permanently depending on whether they are a match or not. If the cards are not a match, then they will flip over. However, if the agent picks two matching cards, they will receive an alert that tells them that got a match. The overall object of the game is to have all matching cards.
+**Input/Output:** Essentially the input is the moves in which the agent chooses the cards in the game. The output would be the feedback received from the backend that lets the agent know if it was a match or not. If it was a match then the agent would be alerted with a message. 
 
 ### 3B
 Storing Data in a List:
@@ -159,13 +159,13 @@ Calling the procedure:
 
 ![3cii](https://user-images.githubusercontent.com/89176673/155948659-6fba6dcc-4d17-4916-86d6-dd537b103303.PNG)
 
-The procedure essentially iterates over the image data. Additionally it prints to the debugger console. Overall the functionality is made more efficient because repitition is not required. 
+The procedure essentially iterates over the image data. Additionally, it prints to the debugger console. Overall the functionality is made more efficient because repetition is not required. 
 
-**Detailed Description:** The algorithim starts of with a for loop which takes the variable "frontimage" from the array frontimages and prints it in the console. Then the if validate ensures that there are no errors in the code and functionality. Then the first and second remove event listeners make it so that the images are flipped when they are clicked on. 
+**Detailed Description:** The algorithm starts off with a for loop which takes the variable "front image" from the array front images and prints it in the console. Then, if validate, ensures that there are no errors in the code and functionality. Then the first and second remove event listeners make it so that the images are flipped when they are clicked on. 
 ### 3D
 **Call 1:** 
 ![call 1](https://user-images.githubusercontent.com/89176673/155948991-1cd93926-8afb-453a-a4dd-dd8f3d9d8d16.PNG)
-The conditions which are being tested in the first call is whether or not the cards are matching. The cards are either permanently flipped or they are unflipped. In more general terms, they are either flipped or turned down. 
+The conditions which are being tested in the first call are whether or not the cards are matching. The cards are either permanently flipped or they are unflipped. In more general terms, they are either flipped or turned down. 
 **Call 2:** 
 The same condition is being tested by the second call, as to whether the cards are matching or not. This essentially determines the functionality of the overall process.
 
@@ -174,7 +174,7 @@ The same condition is being tested by the second call, as to whether the cards a
 # Akhil - Site Search Feature - [Video Link](https://youtu.be/98KXo33uTuY)
 ### 3A 
 **Overall purpose:** Navigate our Beach Resource Website easier by searching for pages.
-**Functionality/Input:** Input text and submit into a search bar which returns a rendered HTML page based on what was searched for. Inputted invalid request for a page that does not exist, and an error message is displayed with a prompt that includes and example of what to search for.
+**Functionality/Input:** Input text and submit into a search bar which returns a rendered HTML page based on what was searched for. Inputted invalid request for a page that does not exist and an error message is displayed with a prompt that includes an example of what to search for.
 **Input/Output:** Text is inputted, rendered HTML page or error message is outputted.
 
 ### 3B
@@ -186,7 +186,7 @@ Using the Data:
 
 <img width="1011" alt="Screen Shot 2022-02-14 at 11 08 21 AM" src="https://user-images.githubusercontent.com/89219514/153929873-dbe1e322-4932-439a-a93c-4df032a9a401.png">
 
-The list being used in this example is beach pages. The other lists can be used by changing the function's used parameter value. The data in the list is organized as a dictionary, and each item in the list represents the name of one of the beach pages and its corresponding URL. The list is used to manage complexity by organizing all of the pages into a list which can be iterated through. This makes searching for the desired list easy by iterating through each item and checking whether it matches the user's input. Without using a list like this, searching all of the pages and their url's would not be possible. 
+The list being used in this example is beach pages. The other lists can be used by changing the function's used parameter value. The data in the list is organized as a dictionary, and each item in the list represents the name of one of the beach pages and its corresponding URL. The list is used to manage complexity by organizing all of the pages into a list that can be iterated through. This makes searching for the desired list easy by iterating through each item and checking whether it matches the user's input. Without using a list like this, searching all of the pages and their URLs would not be possible. 
 
 ### 3C
 Procedure:
@@ -199,9 +199,9 @@ Calling the procedure:
 
 The general function of the procedure recognizes the user's input into a text box, searches the dictionary for a matching beach page, and returns the link of the page. 
 
-**Detailed Description:** variable "x" contains the dictionary data as JSON information. Variable "input" gets user's input from the HTML search bar with the id "beach search". The input is turned to lowercase to prevent case sensitivity. A for loop sets an index marker at position 0, and loops the following instructions _n_ number of times where _n_ is the length of the list "beachPages": The algorithm checks if the substring of the input from index 0 to the length of the input matches any item in the dictionary using the same substring method. This allows a valid return even if the user does not enter the entire name of the page. If true, variable "link" gets assigned to the corresponding URL page and is returned. If none of the items in the list match the input, and error message is displayed, and gives and example using a random number function to pick a random index in the valid list to display as an example.
+**Detailed Description:** variable "x" contains the dictionary data as JSON information. Variable "input" gets the user's input from the HTML search bar with the id "beach search". The input is turned to lowercase to prevent case sensitivity. A for loop sets an index marker at position 0, and loops the following instructions _n_ number of times where _n_ is the length of the list "beach pages": The algorithm checks if the substring of the input from index 0 to the length of the input matches any item in the dictionary using the same substring method. This allows a valid return even if the user does not enter the entire name of the page. If true, the variable "link" gets assigned to the corresponding URL page and is returned. If none of the items in the list match the input, an error message is displayed and gives an example using a random number function to pick a random index in the valid list to display as an example.
 
 ### 3D
-**Call 1:** Search bar takes input of "Del Mar Beach", while function takes parameter "beachPages", and submit button is pressed. Condition tested by the first call is if the input matches an item in the "beach pages" list. Result of this call would return a rendered page with the URL "/del-mar-beach/", and display the page. 
+**Call 1:** Search bar takes the input of "Del Mar Beach", while function takes a parameter "beach pages", and submit button is pressed. Condition tested by the first call is if the input matches an item in the "beach pages" list. The result of this call would return a rendered page with the URL "/del-mar-beach/", and display the page. 
 
-**Call 2:** Search bar takes input of "Pacific Beach", while function takes parameter "aboutPages", and submit button is pressed. Condition tested by second call is if the input matches an item in the "about pages" list. Result of the call would not find a matching page in the list, and run the error code block, by returning the same page, and displaying an error message saying, "Page Does Not Exist. Please search for pages similar to: " and provides a random example of a page in "aboutPages".
+**Call 2:** Search bar takes the input of "Pacific Beach", while function takes a parameter "about pages", and submit button is pressed. Condition tested by the second call is if the input matches an item in the "about pages" list. The result of the call would not find a matching page in the list, and run the error code block, by returning the same page, and displaying an error message saying, "Page Does Not Exist. Please search for pages similar to: " and provides a random example of a page in "about pages".
