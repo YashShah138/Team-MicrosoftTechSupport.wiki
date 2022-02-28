@@ -77,3 +77,9 @@
 > * [added navbar async link and updated db](https://github.com/YashShah138/Team-MicrosoftTechSupport/commit/3ce56987b4a45416d3830c4cc515b5c0bcb70932)
 > * [fixed create feature for async](https://github.com/YashShah138/Team-MicrosoftTechSupport/commit/1f3cdeeed464387481fc704a12120593281e733b)
 ----------------
+* [Beach Memory Game](https://github.com/YashShah138/Team-MicrosoftTechSupport/blob/main/templates/assignments/Beaches/jaypbl.html)
+> * [initial commit](https://github.com/YashShah138/Team-MicrosoftTechSupport/commit/478bf5cfed9f2607002c473c7ef95d84cb62dda0)
+> * [progress commit](https://github.com/YashShah138/Team-MicrosoftTechSupport/commit/7c55622094bb8e344e4835a4b492e050e016786c)
+> * [Shuffling Function](https://github.com/YashShah138/Team-MicrosoftTechSupport/commit/63543508981e8ec50f3e50f0968273dfcb50dfe7)
+> * [Added Iteration and Lists](https://github.com/YashShah138/Team-MicrosoftTechSupport/commit/11d02e34b791733eb855701545bf4bd95316a038)
+----------------
