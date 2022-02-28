@@ -145,9 +145,13 @@ Our stars are initially all grey. They are hidden by the javascript that initial
 - Returns it to the doc through jinja
 
 ![image](https://user-images.githubusercontent.com/43688346/156037182-e4533812-f014-4d39-a694-26bd085f101a.png)
+
 ![image](https://user-images.githubusercontent.com/43688346/156036502-75fcde7c-8d07-4321-95ce-c7839651eab4.png)
+
 ![image](https://user-images.githubusercontent.com/43688346/156036667-f4663d45-0127-4635-b276-519c55e979c3.png)
+
 ![image](https://user-images.githubusercontent.com/43688346/156036622-b1965eee-fa90-45ff-b6b1-e950a6890cf5.png)
+
 ![image](https://user-images.githubusercontent.com/43688346/156037306-cd11b0de-9c7e-4e73-83ee-4cbcc5b5dd71.png)
 
 ### List:
