@@ -125,6 +125,7 @@ Our stars are initially all grey. They are hidden by the javascript that initial
             <div class="clip-star-dark" id="star4"></div>
             <div class="clip-star-dark" id="star5"></div>
         </div>
+</div>
 ***
 ***
 
