@@ -63,4 +63,6 @@
 > * [Survey Backend](https://github.com/YashShah138/Team-MicrosoftTechSupport/commit/bea38c02b4e7f1cc577109447ac2a386f717bfc6)
 > * [Added Points System](https://github.com/YashShah138/Team-MicrosoftTechSupport/commit/6f620a3556c9c2431cda7b6748fbda6e70057e4f)
 > * [Bug Fixes](https://github.com/YashShah138/Team-MicrosoftTechSupport/commit/33353f502326be65b961be12fb828d8ad012cfce)
-* 
+* [Beach Themed Wordle Game](https://github.com/YashShah138/Team-MicrosoftTechSupport/blob/main/templates/assignments/wordle.html)
+> * [Initial Commit](https://github.com/YashShah138/Team-MicrosoftTechSupport/commit/dd4009c4ac98f5ce082855252f4d692fa4e74ce5)
+> * [JS HTML Backend Frontend](https://github.com/YashShah138/Team-MicrosoftTechSupport/commit/6f753ee5cd927348b6b1328eb95a22814bbde9f3)
