@@ -1,5 +1,6 @@
-# Valen - (Beach Guessing Game) [Video of Word Scramble Game](<iframe src="https://player.vimeo.com/video/682711477?h=be8a5f8718" width="640" height="564" frameborder="0" allow="autoplay; fullscreen" allowfullscreen></iframe>)
-Add content here... 
+# Valen - (Beach Guessing Game) 
+Add content here... [Word Scramble Video]([Video of Word Scramble Game](<iframe src="https://player.vimeo.com/video/682711477?h=be8a5f8718" width="640" height="564" frameborder="0" allow="autoplay; fullscreen" allowfullscreen></iframe>))
+
  
 1.0 Overview of Word Scrambler
 Word Scrambler is a game that presents a list of scrambled words that the player must guess. The game tracks correct and incorrect guesses, with the game ending once all words have been determined correctly. Based on how well the player performed, they receive a star rating between zero to five stars. While the game is designed to be initialized with any number of words, the star rating is fixed at zero to five. 
