@@ -1,6 +1,117 @@
 # Valen - (Beach Guessing Game)
 Add content here...
+ 
+1.0 Overview of Word Scrambler
+Word Scrambler is a game that presents a list of scrambled words that the player must guess. The game tracks correct and incorrect guesses, with the game ending once all words have been determined correctly. Based on how well the player performed, they receive a star rating between zero to five stars. While the game is designed to be initialized with any number of words, the star rating is fixed at zero to five. 
+1.1 Setup
+An array is initialized with the unscrambled words to be used during the game. 
+Global variables for keeping score are initialized (totalscore, etc.)
+1.1 Game Initialization
+The website is initialized by calling foo() which scrambles all the words in the word list creating a new array of scrambled words. The scrambled word list is turned into a string, which gets displayed to the player.
+1.1.0 Restart Game
+The game can be restarted and re-initialized by refreshing the web browser. 
+1.2 Game Play
+The player enters a guess into the text box and either hits the Enter key or clicks on the Submit button. This triggers the javascript that processes the guess.
+1.3 Process Guesses
+We iterate over the unscrambled word list and compare to the guess provided by the player. 
+1.3.1 Guessed Correctly
+If there is match, then totalscore is updated and the correctly guessed word is removed from the list of available words. The scrambled version of the word guessed correctly is also removed from the list. 
+1.3.2 Guessed Incorrectly
+The number of incorrect guesses is updated and the player is asked to try again. 
+1.4 Game Over
+When all the words have been guessed correctly the player is informed that the game is over
+1.4.1 Final Score Rating
+Based on how well the player did, they receive a zero to five gold star rating. 
+The algorithm awards each star by changing the graphic from a grey star to a gold star.
+All the stars are displayed at the end at once after the gold stars have been assigned. 
+1.5 Future Work 
+There are additional improvements that can be made to the game.
+1.5.1 Quitting
+Allow the player to quit if they cannot guess the words. The player would get a final star rating based on how well they did up to the point they quit. 
+1.5.2 Long Word Lists
+The game is designed to support as many words as we add to the initial array. The display however does not format very long strings. If the game is going to handle a lot of words then the user interface for presenting those words should be improved from the current comma-separated list on a single line. 
 
+2.0 HTML / CSS
+2.1.0 Background
+Create a fancy background with a beach theme for our game. Make it tall wide enough.
+        div.background {
+            background: url(https://images.unsplash.com/photo-1528784289209-d1bf7e951bcb?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxzZWFyY2h8Mnx8cGFjaWZpYyUyMGJlYWNofGVufDB8fDB8fA%3D%3D&w=1000&q=80) no-repeat;
+            background-size: cover;
+            border: 10px solid black opacity: 0.7;
+            min-width: 400px;
+            min-height: 600px;
+        }
+2.1.1 Guessbox
+We want a guessbox div so we can use styling features aimed at anything in that box.
+div.guessbox p {
+            margin: 10%;
+            font-weight: bold;
+            color: #000000;
+        }
+
+2.1.2 Stars Container
+A container for all the star ratings that lets us hide and show them all as a group.
+ .stars {
+            align-items: top;
+            display: flex;
+            height: 100vh;
+            justify-content: center;
+        }
+       
+2.1.3 Star Shape
+This fancy code creates a star shape using a polygon. This was open-source code we found online. 50 pixels looks like a good size for our star. These stars are gold.
+
+        .clip-star {
+            background: gold;
+            clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+            display: inline-block;
+            height: 50px;
+            width: 50px;
+            align-items: center;
+        }
+2.1.4 Star Shape 
+Exactly the same as the gold star only this star has a grey background. Maybe I could have just used one shape and changed the background color? I was able to get it working by swapping shapes.
+
+        .clip-star-dark {
+            background: #333;
+            clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+            display: inline-block;
+            height: 50px;
+            width: 50px;
+            align-items: center;
+        }
+
+2.2 Body 
+
+2.2.1 Initialize
+
+This important line defines the body and also calls the javascript to initialize the game.
+
+<body onload="initialize();">
+
+2.2.2 Guessbox
+The guessbox includes a scrambleword  label which is used to display all the scrambled words. It has a button that calles getguess() when pressed. It has a text box guesstext where the player enters in each word guess. The label score  is where the score is updated as the game is played.
+
+ <div class="guessbox" align="center">
+            <label id="solve" font-size="20"><br><h2>Solve the scrambled words!</h2></label>
+            <br><br>
+            <label id="scrambleword" font-size="20"></label>
+            <div id="guessword"></div>
+
+
+            <input type="button" value="GUESS" id="guessbutton" onclick="getguess();">
+            <input type="text" name="guess" id="guesstext" onfocus=this.value=''><br>Score:
+          <label id="score"></label>
+    
+2.2.3 Stars
+Our stars are initially all grey. They are hidden by the javascript that initializes the game.
+<div class="stars" id="starbox">
+            <div class="clip-star-dark" id="star1"></div>
+            <div class="clip-star-dark" id="star2"></div>
+            <div class="clip-star-dark" id="star3"></div>
+            <div class="clip-star-dark" id="star4"></div>
+            <div class="clip-star-dark" id="star5"></div>
+        </div>
 ***
 ***
 
