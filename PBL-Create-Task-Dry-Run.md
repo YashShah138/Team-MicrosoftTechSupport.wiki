@@ -131,7 +131,7 @@ Add content here...
 ***
 ***
 
-# Jay - (Memory Game)
+# Jay - (Memory Game) [Video Link](Uploading video1270563009.mp4…)
 ### 3A 
 **Overall purpose:** The overall purpose of the program is to provide for a fun, beach themed game, in which users can participate in. The game is a classic matching game, through which the agents can enjoy themselves to a witty game. 
 **Functionality/Input:** The functionality of the program is to essentially flip two cards over permanently depending if they are a match or not. If the cards are not a match, then they will flip over. However if the agent picks two matching cards, they will recieve an alert which tells that them that got a match. The overall object of the game is to have all matching cards.
