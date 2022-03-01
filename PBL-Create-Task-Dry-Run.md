@@ -137,7 +137,7 @@ Our stars are initially all grey. They are hidden by the javascript that initial
 <img width="1152" alt="Screen Shot 2022-02-11 at 11 40 00 AM" src="https://user-images.githubusercontent.com/89223735/153658420-a484a503-7275-4b42-82b8-7286e3e73b3d.png"> \ 
  I got 2/3 because I missread the answer. I thought it meant that it breaks up the pieces in small bits. But it meant exponentially decreasing.
 
-# Avinh - Wordle Game
+# Avinh - Wordle Game ([video](https://youtu.be/hP12Rj3pUEY))
 
 ### Input:
 
