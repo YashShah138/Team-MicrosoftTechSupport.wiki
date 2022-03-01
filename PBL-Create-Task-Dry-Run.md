@@ -134,8 +134,9 @@ Our stars are initially all grey. They are hidden by the javascript that initial
 [Written Responses](https://docs.google.com/document/d/1UIRmeW4Dpcra5GtODsZPwa_F4fTg7O7HcxUMnaSb_u4/edit?usp=sharing) \
 <img width="407" alt="Screen Shot 2022-02-28 at 8 46 57 AM" src="https://user-images.githubusercontent.com/89223735/156023345-e65fab9b-a53e-4fab-8a55-f71059a18c0f.png"> \
 <img width="556" alt="Screen Shot 2022-02-28 at 8 47 11 AM" src="https://user-images.githubusercontent.com/89223735/156023379-5a570eb0-6c70-46c1-8117-d6d50b8aef07.png"> \
-<img width="1152" alt="Screen Shot 2022-02-11 at 11 40 00 AM" src="https://user-images.githubusercontent.com/89223735/153658420-a484a503-7275-4b42-82b8-7286e3e73b3d.png"> \ 
- I got 2/3 because I missread the answer. I thought it meant that it breaks up the pieces in small bits. But it meant exponentially decreasing.
+<img width="1152" alt="Screen Shot 2022-02-11 at 11 40 00 AM" src="https://user-images.githubusercontent.com/89223735/153658420-a484a503-7275-4b42-82b8-7286e3e73b3d.png">
+
+I got 2/3 because I misread the answer. I thought it meant that it breaks up the pieces in small bits. But it meant exponentially decreasing.
 
 # Avinh - Wordle Game ([video](https://youtu.be/hP12Rj3pUEY))
 
