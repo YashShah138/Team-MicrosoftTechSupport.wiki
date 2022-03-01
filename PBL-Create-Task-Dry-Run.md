@@ -1,3 +1,7 @@
+# [Create Plan Design and Ideas](https://docs.google.com/document/d/14YG7ZscxqKMrEArx1GuzEqcIB_f6ZqT086UE8ttQ3lM/edit?usp=sharing)
+
+***
+
 # Valen - (Beach Guessing Game) 
 Add content here... [https://youtu.be/k9uUI4-word scramble](https://youtu.be/k9uUI4-Haeo)
 
