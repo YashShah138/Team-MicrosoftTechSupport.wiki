@@ -240,6 +240,7 @@ The same condition is being tested by the second call, as to whether the cards a
 ![call 2](https://user-images.githubusercontent.com/89176673/155949061-6a76cc32-7fa2-4eef-8327-abbd04dd5ca9.PNG)
 
 # Akhil - Site Search Feature - [Video Link](https://youtu.be/98KXo33uTuY)
+### [Final Commited Code](https://github.com/YashShah138/Team-MicrosoftTechSupport/blob/ee14dfae0d25b1812d7c171747f12bcc4982f839/templates/layouts/base.html#L44-L112)
 ### 3A 
 **Overall purpose:** Navigate our Beach Resource Website easier by searching for pages.
 **Functionality/Input:** Input text and submit into a search bar which returns a rendered HTML page based on what was searched for. Inputted invalid request for a page that does not exist and an error message is displayed with a prompt that includes an example of what to search for.
