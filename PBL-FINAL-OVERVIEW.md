@@ -15,13 +15,13 @@
 
 ## Sassy/Bootstrap
 
-We use sassy to extend a background image to all of the pages
+We used scss to extend this background color to all pages
 
-![image](https://user-images.githubusercontent.com/43688346/156043945-d4809519-2f95-4848-a5af-e2321a2c02c9.png)
+![image](https://user-images.githubusercontent.com/43688346/156104847-2609447f-8c85-4fe8-8fa4-452cf2adcf54.png)
 
-![image](https://user-images.githubusercontent.com/43688346/156047576-f1a8c2f6-16af-4d6b-8658-1df0caa4b974.png)
+![image](https://user-images.githubusercontent.com/43688346/156104860-cb2f1b64-2375-4bd6-a2cf-d3d99b548b5a.png)
 
-![image](https://user-images.githubusercontent.com/43688346/156047665-723a2f7f-d6c3-4b88-86a3-6ae2e129bcb0.png)
+![image](https://user-images.githubusercontent.com/43688346/156104880-e1fe940b-673b-44b9-a97a-b1c0d91d6e4a.png)
 
 ### Commits:
 * [Creating CSS using sassy CSS bootstrap](https://github.com/YashShah138/Team-MicrosoftTechSupport/commit/8e548dcd9da52630c4fc5af7f4e19fba9737ba23#diff-6a447ed51bfc5f30079c381810b36066950762753e74b829e92a939ea1bc9b3d)
