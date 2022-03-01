@@ -45,7 +45,7 @@ We used scss to extend this background color to all pages
 
 ***
 
-## CRUD Async Operation (Demonstrated in [Runtime Video](https://youtu.be/ASsK6VMMhAA))
+## CRUD Async Operation (Demonstrated in [Runtime Video](https://youtu.be/ASsK6VMMhAA?t=28))
 * Uses the Javascript FETCH API to ask (request) an output (response) when calling the database to display data
 * Fetch occurs asynchronously which doesn't require a page reload to update
 * can happen in the background while other processes are running
